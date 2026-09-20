@@ -73,6 +73,12 @@ A sports goods website focused on product presentation, category browsing, and a
 https://github.com/laiba-03-hussain/WillsonsGoodsSports
 
 ---
+### 💱 CurrenSee
+
+A Flutter-based currency converter application focused on currency conversion, exchange rates, market trends, currency news, and rate alerts.
+
+🔗 **GitHub:**
+https://github.com/laiba-03-hussain/App_CurrenSee.git
 
 <!-- Snake Game Repo View -->
 
